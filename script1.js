@@ -1,6 +1,6 @@
 function requirements(){
     let username = document.forms["homePage"]["customerName"].value
-    document.forms["homePage"]["customerName"].value = customerName.trim();
+    document.forms["homePage"]["customerName"].value = username.trim();
     if (username.trim() === ""){
         alert("Username must be filled.");
         return false;
