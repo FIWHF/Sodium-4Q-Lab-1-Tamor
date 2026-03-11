@@ -1,0 +1,51 @@
+<!DOCTYPE html >
+<html> 
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Joseph Emmanuel U. Tamor, 9-Sodium">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form  name="homePage" action="checkout.html" onsubmit="return requirements()">
+            <Label for="customerName"> Customer Name: </Label>
+            <input type="text" name="customerName" id="customerName" required>
+
+            <br><br>
+
+            <label> Budget for grocery trip: </label>
+            <input type="number" name="groceryBudget" id="groceryBudget" required min="1">
+
+            //Grocery list
+
+            <br><br>
+
+            <Label> Cucumbers: </Label>
+            <input type="number" name="cucumberSelect" id="cucumberSelect" required min="0">
+
+            <br>
+
+            <Label> Lettuce: </Label>
+            <input type="number" name="cucumberSelect" id="cucumberSelect" required min="0">
+
+            <br>
+
+            <Label> Tomato: </Label>
+            <input type="number" name="cucumberSelect" id="cucumberSelect" required min="0">
+
+            <br>
+
+            <Label> Salad Dressing: </Label>
+            <input type="number" name="cucumberSelect" id="cucumberSelect" required min="0">
+            
+            <br><br>
+
+            <button type="submit"> Submit List </button>
+            <button type="reset"> Reset List</button>
+        </form>
+        
+        <script src="script1.js"></script>
+        </body>
+    </html>
+                     
